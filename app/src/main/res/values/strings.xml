@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VideoFinder</string>
+    <string-array name="sort_options">
+        <item>relevance</item>
+        <item>viewCount</item>
+        <item>rating</item>
+        <item>date</item>
+    </string-array>
+</resources>
